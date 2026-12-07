@@ -1,0 +1,12 @@
+{
+  "name": "parkour-master-2d",
+  "version": "1.1.0",
+  "description": "2D-паркур в браузере: регистрация, вход, ник, рекорды и таблица лидеров",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
